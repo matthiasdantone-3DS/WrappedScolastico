@@ -1,0 +1,12 @@
+{
+  "name": "wrapped-scolastico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Il riepilogo grafico del tuo anno di scuola: voti, media, assenze e momenti in stile Wrapped.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 3000"
+  },
+  "license": "MIT"
+}
